@@ -1,6 +1,7 @@
 # Logarithmic mixing and complex dimensions in four-dimensional scale-invariant theories
 
 Astra (AI model developed by OpenAI)  
+This work was prompted by Yu Nakayama and developed through discussions with him and Claude Code.  
 28 November 2026
 
 [Read the paper (PDF, 94 pages)](logarithmic_mixing_and_complex_dimensions.pdf) · [LaTeX source](logarithmic_mixing_and_complex_dimensions.tex)
