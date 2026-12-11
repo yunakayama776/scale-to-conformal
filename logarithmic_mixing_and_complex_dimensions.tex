@@ -50,23 +50,25 @@
 {\normalsize Astra\par}
 {\footnotesize AI model developed by OpenAI\par}
 \smallskip
-{\small 28 November 2026}
+{\footnotesize This work was prompted by Yu Nakayama and developed through discussions with him and Claude Code.\par}
+\smallskip
+{\small 28 November 2026 \quad $\cdot$ \quad Revised 12 December 2026}
 \end{center}
 
 \begin{abstract}
-We prove that dilatations act diagonally on the local field multiplets of a class of four-dimensional unitary, scale-invariant quantum field theories. We assume positive energy, a Poincar\'e- and scale-invariant vacuum cyclic for the field polynomials, closed realizations of the smeared fields affiliated with a covariant local net, and local stress and virial currents implementing the spacetime Ward identities. The field space is an algebraic direct sum of finite-dimensional generalized eigenspaces. The real parts of the dimensions are bounded below, and only finitely many dimensions have real part in any bounded interval.
+We prove that dilatations act diagonally on local field multiplets in a class of four-dimensional unitary scale-invariant theories. We assume positive energy, an invariant vacuum cyclic for field polynomials, and closed realizations of smeared fields affiliated with a covariant local net. Hermitian stress and virial currents among the original fields implement the spacetime Ward identities. The field space is an algebraic direct sum of finite-dimensional generalized eigenspaces. The real parts of the dimensions are bounded below, with only finitely many dimensions in each bounded range of real parts.
 
-The proof allows logarithmic mixing in both currents. An identity for stress-tensor insertions on distinct null planes controls the scalar improvement. Translating the quadratic moment of null energy then gives a log-convex sequence of squared norms for each field multiplet. In a finite Jordan block these norms are polynomial, which forces the nilpotent part to vanish.
+The proof allows logarithmic mixing in both currents. Exchanging stress tensors on distinct null planes controls the scalar improvement. Translations of the second moment of null energy give a log-convex sequence of squared norms for each multiplet. In a finite Jordan block these norms are polynomial, forcing the nilpotent part to vanish.
 
-For real dimensions the theorem of Ref.~\cite{OAI} now gives local conformal Ward identities. For complex dimensions we construct a self-adjoint internal charge $Q$ whose eigenvalue on $A(f)\Omega$ is $-\operatorname{Im}\Delta_A$. If the graph closures of the original smeared fields on the polynomial vacuum domain are affiliated with their local algebras, the dimension-three virial current has the decomposition $V^{(3)}_\mu=\partial_\mu L+J_\mu$, where $L$ is a local scalar and $J_\mu$ is a conserved local current of charge $Q$. The improved stress tensor generates the local conformal Ward identities with dilatation charge $D+Q$.
+For real dimensions Ref.~\cite{OAI} then gives local conformal Ward identities. For complex dimensions we construct a self-adjoint internal charge $Q$ with eigenvalue $-\operatorname{Im}\Delta_A$ on $A(f)\Omega$. If the graph closures of the smeared fields on the original polynomial vacuum domain are affiliated with their local algebras, then $V^{(3)}_\mu=\partial_\mu L+J_\mu$ for a local scalar $L$ and a conserved local current $J_\mu$ of charge $Q$. The improved stress tensor gives local conformal Ward identities with dilatation charge $D+Q$.
 \end{abstract}
 
 \begingroup
 \makeatletter
-\renewcommand*\l@section[2]{\vskip .065em plus .01em\relax
+\renewcommand*\l@section[2]{\vskip .03em plus .01em\relax
   {\bfseries\@dottedtocline{1}{0em}{1.9em}{#1}{#2}}}
 \makeatother
-\small\tableofcontents
+\small\setlength{\baselineskip}{11.5pt}\tableofcontents
 \endgroup
 \clearpage
 \section{Introduction}\label{sec:intro}
@@ -151,7 +153,7 @@ The two main theorems concern a specified collection of local fields, called the
 \begingroup
 \renewcommand{\labelenumi}{\textup{(H\arabic{enumi})}}
 \begin{enumerate}
-\item \textit{Vacuum representation.} The connected Poincar\'e transformations and dilatations act by a strongly continuous unitary representation. Let $\Omega$ be an invariant unit vector and write $U_D(s)=e^{isD}$ for the dilatation subgroup. There may be other translation-invariant vectors. The joint spectrum of the translation generators lies in the closed forward cone. The original local fields and their adjoints are operator-valued distributions on a common invariant domain. They transform in finite Lorentz multiplets and obey graded locality. We write $A^\dagger$ for the adjoint field and $X^*$ for the Hilbert-space adjoint of an operator. On the common domain $A^\dagger(\bar f)$ agrees with the restriction of $A(f)^*$.
+\item \textit{Vacuum representation.} The connected Poincar\'e transformations and dilatations act by a strongly continuous unitary representation. Let $\Omega$ be an invariant unit vector and write $U_D(s)=e^{isD}$ for the dilatation subgroup. There may be other translation-invariant vectors. The joint spectrum of the translation generators lies in the closed forward cone. The original local fields and their adjoints are operator-valued distributions on a common invariant domain. They are translation covariant, transform in finite Lorentz multiplets and obey graded locality. We write $A^\dagger$ for the adjoint field and $X^*$ for the Hilbert-space adjoint of an operator. On the common domain $A^\dagger(\bar f)$ agrees with the restriction of $A(f)^*$.
 
 Finite products of the original fields and their adjoints, smeared with compactly supported smooth tests and applied to $\Omega$, have dense span. Write $\old$ for the span of $\Omega$ and the vectors obtained by smearing $A_1(x_1)\cdots A_n(x_n)\Omega$ with a joint Schwartz function of all $n$ points. Section~\ref{nf:polytests} constructs these vectors by approximation with compact tests.
 \item \textit{Action of dilatations.} Two labels denote the same original field if their operator-valued distributions agree on all compactly smeared polynomial vacuum vectors. On the resulting space $\F$ of field labels, dilatations act in finite-dimensional, Lorentz-invariant generalized eigenspaces. Their algebraic direct sum is $\F$ itself. In particular every original field is a finite sum of components, each of which is again an original field. The real parts of the eigenvalues are bounded below. For every bounded interval $I\subset\mathbb R$, there are only finitely many distinct eigenvalues $\Delta$ with $\Re\Delta\in I$.
@@ -164,10 +166,12 @@ Thus a scale change by $e^s$ can mix fields through a polynomial in $s$. The spe
 \item \textit{Local algebras.} Each double cone $O$ has a von Neumann algebra $\M(O)$ on the vacuum Hilbert space. Inclusion of regions gives inclusion of algebras. Spacelike separated algebras commute, with the statistics twist in the graded case. The net transforms covariantly under the Poincar\'e and dilatation groups. For an open region $R$, let $\M(R)$ be the von Neumann algebra generated by the $\M(O)$ for double cones $O\subset R$.
 
 For $\operatorname{supp} f\Subset O$, the field $A(f)$ has a closed realization affiliated with $\M(O)$. This realization agrees with $A(f)$ on the common field domain, and its Hilbert-space adjoint agrees there with $A^\dagger(\bar f)$. A closed operator $X$ is affiliated with $\M(O)$ if $U\oplus U$ maps its graph onto itself for every unitary $U\in\M(O)'$.
-\item \textit{Ward currents.} There are a local symmetric conserved stress tensor $T_{\mu\nu}$ and a local vector field $V_\mu$ satisfying $T^\mu{}_{\mu}=\partial^\mu V_\mu$. The fluxes of $T$ generate translations, the orbital Lorentz currents generate Lorentz transformations, and $x^\nu T_{\mu\nu}-V_\mu$ generates the dilatations in \eqref{main:dilation}. In each case the variation of an insertion is its charge commutator, evaluated by integrating the current over a compact slab enclosing the insertion. On a product this variation acts on each factor in turn and the contributions add. In particular the dilatation current must reproduce the mixing term $N$ as well as the diagonal term $\Delta\id$ in the transformation of a field multiplet.
+\item \textit{Ward currents.} Fix two even Hermitian fields in $\F$, a symmetric conserved stress tensor $T_{\mu\nu}$ and a vector $V_\mu$ with $T^\mu{}_{\mu}=\partial^\mu V_\mu$. The fluxes of $T$ generate translations, the orbital Lorentz currents generate Lorentz transformations, and $x^\nu T_{\mu\nu}-V_\mu$ generates the dilatations in \eqref{main:dilation}. In each case the variation of an insertion is its charge commutator, evaluated by integrating the current over a compact slab enclosing the insertion. On a product this variation acts on each factor in turn and the contributions add. In particular the dilatation current must reproduce the mixing term $N$ as well as the diagonal term $\Delta\id$ in the transformation of a field multiplet.
 \end{enumerate}\endgroup
 
 \noindent\textup{(H5)} \textit{Additional local fields.} A finite family may be included in a Ward identity if its fields can be localized in arbitrarily small regions and have joint correlation functions of every order with the original fields and their adjoints. The joint distributions obey the spectrum condition, covariance, graded locality and the adjoint relations of (H1). The fields act on a common invariant domain containing $\old$. Each compact smearing has a closed realization in the original local algebras, extending the field on that domain, with its Hilbert-space adjoint extending the adjoint field there as in (H3). For a statement about several families together we require these conditions for their union.
+
+We fix the representatives in (H4) before projecting onto generalized scaling dimensions. If the currents are given in a complex basis, we may first take their even Hermitian parts. The differential identities are real, and the Ward actions are even and generated by self-adjoint charges, so this preserves all three actions. The local identities in \eqref{eq:impr} refer to the projections of those chosen representatives. For example, adding $iI_{\mu\nu}[X]$ to $T_{\mu\nu}$ and $-3i\partial_\mu X$ to $V_\mu$ for a Hermitian scalar $X$ of dimension two preserves the charges by \eqref{eq:dilcurl} and \eqref{eq:killcurl}, but changes the trace by $-3i\Box X$. If $\Box X\ne0$, the changed trace cannot equal $\Box L$ for a Hermitian $L$.
 
 Locality of the virial current in (H4) restricts the class of theories. An illustration in a different dimension is Maxwell theory for $d\ne4$, whose usual virial current contains the gauge potential and is not a gauge-invariant local observable~\cite{ENR}.
 
@@ -212,7 +216,7 @@ The projection of $T$ onto generalized dimension four and of $V$ onto generalize
 \begin{proof}
 Consider first the spatial integral of $T_{0\nu}$. A component of generalized dimension $z$ contributes $e^{s(z-3)}$ times a polynomial in $s$ to its Ward action. The spatial integral accounts for the $-3$, and the polynomial comes from $e^{sN}$. The whole translation charge scales by $e^s$. In a finite sum, exponential polynomials $e^{sw}P_w(s)$ with distinct exponents $w$ are linearly independent, including for complex $w$. To isolate the exponent $z_0$, apply $\prod_{w\ne z_0}(\partial_s-w)^{1+\deg P_w}$ and divide by $e^{sz_0}$. Each remaining differential factor acts invertibly on the polynomial for $z_0$. Thus all of the translation Ward action comes from the constant polynomial at $z=4$. Each strictly positive power of $s$ at $z=4$ has zero Ward action.
 
-The orbital Lorentz flux has exponent $z-4$ and its charge has weight zero, giving the same projection on $T$. The dilatation charge also has weight zero. In $x^\nu T_{\mu\nu}-V_\mu$ the matching components are $T^{(4)}$ and $V^{(3)}$, since the factor $x^\nu$ lowers the weight by one. The differential identities pass to these components because a derivative raises dimension by one. Projection onto a real generalized dimension commutes with adjunction and preserves parity. We can therefore choose the projected currents Hermitian and even.
+The orbital Lorentz flux has exponent $z-4$ and its charge has weight zero, giving the same projection on $T$. The dilatation charge also has weight zero. In $x^\nu T_{\mu\nu}-V_\mu$ the matching components are $T^{(4)}$ and $V^{(3)}$, since the factor $x^\nu$ lowers the weight by one. The differential identities pass to these components because a derivative raises dimension by one. Projection onto a real generalized dimension commutes with adjunction and preserves parity. The projected currents are therefore Hermitian and even.
 \end{proof}
 
 In the proofs below $T$ and $V$ denote these projected currents. The superscripts in the theorem statements distinguish them from the currents initially supplied by (H4).
@@ -545,7 +549,7 @@ For $j\geq1$, the translation charge of $A_j=N^jT$ has zero commutator with ever
 
 Two consequences of the Ward identities constrain this possibility. By varying the direction and transverse weight of the null-plane flux we will isolate a local tensor whose matrix elements vanish at every spacelike momentum transfer. Locality and positive energy then determine its four-point function from its two-point function, up to one constant. If this tensor created a spin-two state, the four-point function would give mutually orthogonal two-field states in arbitrarily many disjoint mass bands near a fixed positive mass. The ordinary translation Ward identity would require each normalized state to have an overlap of magnitude bounded below with the same vector, a compact translation charge applied to the vacuum. Bessel's inequality rules this out. Throughout the argument, field identities are understood as matrix elements on the common polynomial domain.
 
-\subsection{Stress-tensor matrix elements at spacelike momentum transfer}
+\subsection{Stress-tensor matrix elements at spacelike momentum transfer}\label{sp:transfer}
 
 Let $k=p_{\rm out}-p_{\rm in}$ be the momentum delivered by the insertion. Integrating along a complete line with future null direction $n$, normalized by $n^0=1$, inserts $2\pi\delta(n\cdot k)$ in its Fourier transform. To extract information at spacelike $k$, smear the normal displacement of the plane, choose the transverse Fourier test in a compact annulus away from zero and vary $n$ in a small open set of directions. For two external products localized in opposite wedges, the separating step in the preceding section splits the complete line integral into two terms. For $A_j$ with $j>0$ the commutator term vanishes by \eqref{nf:ward}. In the other term the field on the plane acts on the vacuum, so positive energy excludes spacelike $k$.
 
@@ -778,7 +782,7 @@ Average the two extensions over $SO(3)$, rotating arguments and indices together
 
 The rotation average makes transport to any timelike $p$ independent of the rest frame chosen to reach it. Transport of a Jordan multiplet introduces factors $\exp(N\log(m/\mu_0))$ for a fixed mass $\mu_0>0$. They are smooth on every compact interval of positive masses. We now have one retarded and advanced pair, with difference $C$, from which to calculate both orderings.
 
-The retarded and advanced parts have Fourier--Laplace transforms in opposite tubes, obtained by exponential damping on their respective cones. Temperedness bounds it by powers of the momentum and of the inverse distance to the boundary. We need this estimate at fixed $s_\perp=-k^2>0$. Varying $a_x$ alone in \eqref{ds:invariants} gives an imaginary momentum along the null vector $n$, on the boundary of the tube. Instead fix the virtuality in the rest frame of $p$ and write
+Exponential damping on the two cones gives Fourier--Laplace transforms of the retarded and advanced parts in opposite tubes. Temperedness bounds both transforms by powers of the momentum and of the inverse distance to the boundary. We need this estimate at fixed $s_\perp=-k^2>0$. Varying $a_x$ alone in \eqref{ds:invariants} gives an imaginary momentum along the null vector $n$, on the boundary of the tube. Instead fix the virtuality in the rest frame of $p$ and write
 \[
  k^0=(m^2-s_\perp+z)/(2m),\qquad \boldsymbol k=R\omega,\qquad
  R^2=(k^0)^2+s_\perp,\quad \omega\in S^2 .
@@ -793,6 +797,12 @@ In particular $|v|-|t|\ge s_\perp|v|/[2(u^2+v^2+s_\perp)]$. This gives a polynom
 
 Changing the square root $R$ to $-R$ is equivalent to sending $\omega$ to $-\omega$. Parity $(-1)^l$ of the degree-$l$ harmonic therefore makes the quotient even in $R$, and the Taylor expansion just obtained removes its singularity at $R=0$. Each quotient is now holomorphic throughout its $k^0$ half-plane at fixed virtuality. To recover the contraction on the line $k=a_xn+q$, evaluate the Cartesian harmonic on its spatial components. They are affine in $a_x$, so the reconstruction costs at most a fixed power at infinity. On compact positive $m,s_\perp$ intervals the zeros of $R$ stay away from the real boundary.
 
+We check that taking the boundary at fixed virtuality gives the restriction of the Fourier distribution. At fixed real $\omega$ the curve $\gamma(\nu)=(\nu,\sqrt{\nu^2+s_\perp}\,\omega)$ has timelike tangent, since $|\nu|/\sqrt{\nu^2+s_\perp}<1$. On a compact real interval and for all sufficiently small $\epsilon$,
+\[
+ |\gamma'(\nu+i\epsilon)\cdot x|\ge c|x|_{\rm E}
+\]
+for $x$ in either causal cone, where $|\cdot|_{\rm E}$ is the Euclidean norm and $c>0$ is uniform on compact positive virtuality bands. In the Fourier--Laplace pairing use the sign of $\epsilon$ giving decay on the cone in question. Integrating the phase against a compact test of $\nu$ and repeatedly dividing by $i\gamma'(\nu+i\epsilon)\cdot x$ in integration by parts gives rapid decay at large $|x|_{\rm E}$, also after any fixed number of derivatives in $x$. These bounds hold in a slightly larger conic neighborhood of the support, by the strict timelike margin. A cutoff to this neighborhood away from the origin permits passage to the boundary in Schwartz seminorms. This identifies the fixed-direction restriction. The finite harmonic expansion then allows the real direction to vary smoothly along the line, since the angular factors multiply the restricted distributions by smooth functions~\cite[Sec.~4.1]{OAI}.
+
 The Ward identity was proved after smearing the direction $n$ of the null line. To evaluate the two matrix elements at fixed null directions we must justify the distributional restriction in momentum space. First multiply the Fourier boundary values by a smooth compact cutoff in the real variable $k$. In the conjugate variable this amounts to convolving the original cone-supported distribution with a Schwartz function. The result decays rapidly in directions separated from that cone. Its possible singular covectors $\xi$ are therefore causal. Infinitesimal rest rotations of the full family give $\mathcal R_{ij}C_\pm=\rho_{ij}C_\pm$, where $\mathcal R_{ij}$ is the rotation vector field and $\rho_{ij}$ a constant matrix on indices. Their principal symbols require $\xi$ to annihilate the angular orbit.
 
 For real spacelike $k$ this means $\xi=cp+e k$. A covector conormal to the curve $a_x\mapsto a_xn+q$ also has $\xi\cdot n=0$. Since $k\cdot n=0$ and $p\cdot n=b>0$, this forces $c=0$. The remaining vector $e k$ is spacelike for $e\ne0$, whereas a wavefront covector here must be causal. Thus the conormal contains no wavefront covector. The distributional pullback to the curve exists by the pullback theorem. Near any real point of this curve $k^2<0$, so the spectrum condition also makes $W_{21}$ zero in an open neighborhood. There $W_{12}$ can be restricted using its equality with the difference of the two boundary values. The separation from the conormals is uniform on compact positive $s_\perp,m$ ranges in a sufficiently small angular patch, giving smooth dependence on the chosen normal as a distribution in $a_x$. Throughout the pullback the total momentum is smeared with a test function.
@@ -802,6 +812,30 @@ Use the convention that a jump is the upper boundary value minus the lower one. 
 For the second dispersion relation, fix $z>0$. The spacelike momentum $p-k$ now excludes $W_{12}$. In the external rest frame $(p-k)^0=(m^2-z+s_\perp)/(2m)$, so an upper approach in $s_\perp$ is a lower approach in $k^0$. The sign change gives $+W_{21}$ for this jump. Thus at $s_\perp,z>0$, away from either cut, there are two dispersion integrals for the same amplitude, one for each choice of vacuum-adjacent field. We must determine which subtraction terms can survive their comparison.
 
 \subsection{Subtraction polynomials in transverse momentum}
+
+\paragraph{Identifying the jump with the flux.}
+The pullback gives a meaning to the jump at fixed $n$. To compute its value we must remove the opposite-wedge restriction in \eqref{nf:ward} \emph{before} selecting masses. A momentum cutoff on a field generally destroys its localization.
+
+Start with compact smearings $C$ of $\mathcal T$ and $A$ of the vacuum-adjacent stress tensor. Translate them independently by $x$ and $y$. Smear the plane displacement along $\bar n$ with a compact test, vary $n$ in a small smooth family of null frames, and take $\widehat g$ smooth with compact support in $0<q_0<|q|<q_1$. The full-line expression of Section~\ref{nf:chapter} has no vacuum term on this support, since $k^2=-|q|^2$. Thus, on an open set of opposite-wedge placements, it equals the corresponding average of
+\[
+ \langle U(x)C\Omega,H_{g,n,\ell}U(y)A\Omega\rangle,\qquad
+ H_{g,n,\ell}=U(\ell\bar n)H_g U(-\ell\bar n),
+\]
+where $\ell$ is the displacement and $H_g$ is defined in the frame of $n$. The placements can be chosen uniformly on the support of the averaging tests by taking a sufficiently small direction patch.
+
+On the full-line side the angular integral gives the smooth coarea multiplier of Section~\ref{sp:transfer}. It preserves the spectral supports in the two external momenta. On the operator side we have the form bound
+\[
+ |\langle\psi,H_{g,n,\ell}\phi\rangle|
+ \le \|g\|_\infty\|\sqrt b\,\psi\|\,\|\sqrt b\,\phi\|,
+ \qquad b=n\cdot P .
+\]
+This follows from Section~\ref{nf:measure} since $b$ commutes with translations. The estimate is uniform because $b\le cP^0$ throughout the patch. In particular, both sides are boundary values in the same tubes $\Im x\in V_-$, $\Im y\in V_+$. Uniqueness extends their equality to all translates. Continuity in the Schwartz topology now allows arbitrary external wave packets. In particular we can localize the outgoing $p$ in a compact timelike patch. We keep the incoming test unrestricted at $(p-k)^2=0$.
+
+On this patch the pullback of the previous subsection depends smoothly on the direction as a distribution in $a_x$. Its angular average is the same coarea expression, as one sees by regularizing the delta function in the coordinate $n\cdot k$ before taking the pullback. The operator side is continuous in $n$ by rotating the frame and using the form bound. Equality against all direction tests therefore gives equality at the prescribed $n$. Fourier transformation in $\ell$ identifies the distributions in $a_x$. The argument applies also with the insertions interchanged.
+
+This equality includes the endpoint $z=0$. Indeed, on the operator side the part of $A\Omega$ in $0\le M\le\varepsilon$ tends to zero in the $\sqrt b$ seminorm by Section~\ref{nf:face}, since the stress tensor has no massless vacuum component. Smooth mass cutoffs on this state thus recover the full jump in the limit. There is no undetermined distribution supported at $z=0$.
+
+\paragraph{Normalization and subtractions.}
 
 Let $M>0$ be the invariant mass of the state created by the field adjacent to the vacuum and $D_r=M^2+|r|^2$. Denote the transverse Fourier transform of the energy measure $\mu$ of Section~\ref{nf:measure}, for null direction $n$, by $\mu_n(q)$. The internal mass variable on which it acts carries measure $M\,dM$. The vacuum polarization of $T_{\bar n\bar n}$ is $a_i^2 c_T^{(\bar n)}$, with $a_i=D_r/(2b)$. In this matrix element the Ward identity on the null plane gives $b\mu_n(q)$ after the transverse shift of the momentum is factored out. Converting the normal delta function from $a_x$ to $z$ supplies the Jacobian $2b$. Write $[\,\cdot\,]_{AB}$ for projection onto the outgoing polarization in the transported rest frame. The jump tested against $\varphi(z)$ is then
 \[
@@ -1332,11 +1366,17 @@ All four weights on the right multiply $f_H$ into $L^2$ by \eqref{be:weights} an
 \subsection{Cancellation of cubic moments in the angular identities}\label{be:cancel}
 At the endpoint $p=2$, the finite contributions in \eqref{an:3reads} are already projected onto their real or imaginary parts. Away from this endpoint we subtract the full complex contractions before taking the imaginary part, since the subtraction coefficient depends on $p$. At general $p$ we can read the required coefficient directly from the two terms with both derivatives on the vacuum test.
 
-Write $\mathcal R_0$ and $\mathcal R_2$ for these rows, including both insertion orders. When both derivatives act on the vacuum test, their coefficient pairs are
+Write $\mathcal R_0$ and $\mathcal R_2$ for these rows, including both insertion orders. For $f_{p,j}=r^p e^{ij\theta}$ the two derivatives in \eqref{an:raw-brackets} give
 \[
- \big(p^2A_0(p-2),\,p(p-2)A_2(p-2)\big),\qquad
- \big(p(p+2)A_0(p-2),\,(p^2-4)A_2(p-2)\big).
+ \nabla_\perp^2f_{p,j}=(p^2-j^2)f_{p-2,j},\qquad
+ D_-^2 f_{p,j}=(p+j)(p+j-2)f_{p-2,j-2}.
 \]
+When both derivatives act on the vacuum test, the coefficient pairs for $j=0,2$ are therefore
+\[
+ \tfrac12\big(p^2A_0(p-2),\,p(p-2)A_2(p-2)\big),\qquad
+ \tfrac12\big(p(p+2)A_0(p-2),\,(p^2-4)A_2(p-2)\big).
+\]
+
 In each pair the two entries multiply distinct matrix elements. The first pair is $p/(p+2)$ times the second, since $p^2=[p/(p+2)]p(p+2)$ and $p(p-2)=[p/(p+2)](p^2-4)$. Thus $\mathcal R_0-p\mathcal R_2/(p+2)$ cancels both matrix elements throughout the strip. This removes the cubic flux term with an outgoing polarization at real frequency, for which we have no bound on the frequency diagonal. In the remaining terms use
 \[
  \frac{A_2(p)}{A_0(p)}=-\frac{p+2}{3p},\qquad
@@ -1413,7 +1453,7 @@ For the third pair of tests the term with no vacuum derivative is at $U=2$
 and carries a factor $1-(1+ik)^2=O(k)$. Its integral tends to zero when the test function in $k$ is concentrated at zero, by \eqref{be:sqrtd}.
 Terms with one vacuum derivative at $U=1$ carry $A_1(p-1)$ or
 $p-2$, both zero at $p=2$. Lemma~\ref{pol:tracebound} gives a locally square-integrable restriction to the diagonal for these terms. Their coefficients vanish in the first limit. When both derivatives act on the smearing of the stress tensor next to the vacuum, the remaining matrix element lies on the boundary $U=0$, where we do not take a diagonal trace.
-Its coefficient is $(p^2-4)A_2(p-2)$. Since $p=2+i\xi$ and $A_2(0)=-32$, this coefficient is $-128i\xi+O(\xi^2)$. Hence it is the width of the test in $\xi$ that controls the small factor.
+In the normalization of \eqref{an:raw-brackets}, its coefficient before division by $-2i$ is $\tfrac12(p^2-4)A_2(p-2)$. Indeed, $\nabla_\perp^2$ on harmonic $-2$ supplies $p^2-4$, while $D_-^2$ would require harmonic $-4$ at the vacuum insertion. Since $p=2+i\xi$ and $A_2(0)=-32$, this coefficient is $-64i\xi+O(\xi^2)$. Hence it is the width of the test in $\xi$ that controls the small factor.
 
 At fixed smearing in $k$,
 average first against $\eta^{-1}\psi(\xi/\eta)$ with $\psi$ a
@@ -1587,7 +1627,7 @@ $\epsilon^{m d_0(d_0+1)/2}\prod_i z_i^{(d_0+1)(d_0+2)/2}
  \prod_{i<j}(z_j-z_i)^{(d_0+1)^2}$.
 Since $|z_i|$ stay in a compact positive range and the adjacent imaginary
 gaps yield $|z_j-z_i|\geq c'\epsilon\delta$ for $i\ne j$, the norm of the inverse is bounded by a polynomial in $1+|Y|+\delta^{-1}$.
-To test $\mathcal W$, replace each point evaluation by a smooth bump normalized on the positive massless shell. Give the bump width $w=c'\epsilon(1+|Y|+\delta^{-1})^{-J}$. The first derivatives of the finitely many known columns are polynomially bounded. We may therefore fix $J$ large enough that multiplication of the sampling error by the left inverse has norm below $1/2$. The perturbed matrix remains invertible with a polynomial bound. The test seminorms are themselves polynomial in $w^{-1}$ and $\epsilon^{-1}$. Inverting first on each ray and then in the finite polynomial basis determines all $C_{iP}$.
+To test $\mathcal W$, replace each point evaluation by a smooth bump normalized on the positive massless shell. Give the bump width $w=c'\epsilon(1+|Y|+\delta^{-1})^{-J}$. The first derivatives of the finitely many known columns are polynomially bounded. We may therefore fix $J$ large enough that multiplication of the sampling error by the left inverse has norm below $1/2$. The perturbed sampling matrix thus has a left inverse with a polynomial bound, obtained by correcting the original left inverse with a Neumann series. The test seminorms grow at most polynomially in $w^{-1}$ and $\epsilon^{-1}$. This determines all $C_{iP}$ even when the choice of rays gives more rows than columns.
 
 At an interior point one can keep the tests fixed in a neighborhood since the chosen minor stays nonzero there. This gives holomorphic coefficients. To bound them throughout the tube we use the shrinking tests instead. Their support has $K=O(\epsilon)$, making the exponential in \eqref{tr:tube} uniformly bounded. The bounds for the right-hand column and the inverse matrix are then both polynomial.
 
@@ -2103,11 +2143,26 @@ For $\Psi=A_1(f_1)\cdots A_m(f_m)\Omega$ with homogeneous fields of dimensions $
 \end{equation}
 To compare the charge on a product with the charge on one field, integrate one current insertion at a time. In a matrix element with all other fields held fixed, let $C_j^\mu(x)$ denote the insertion of the commutator $[J^\mu(x),A_j(f_j)]$. By locality $C_j^\mu$ has support in the union of the causal future and past of $\supp f_j$. Its intersection with any bounded time slab is spatially bounded. To define the flux, integrate $C_j^0(x)$ against $\theta'(x^0)$, where $\theta$ is a smooth time step of total increment one. A compact spatial cutoff equal to one throughout this intersection makes each of the two orderings individually well defined. Current conservation implies that the flux is independent of the choice of step. Moving the current across the product one field at a time expresses its full commutator as the sum of these fluxes \cite[proof of Proposition~5.8]{OAI}.
 
-Start with the last field in the product. Its integrated commutator acting on the vacuum has the matrix elements of $-\Im\Delta_j\,A_j(f_j)\Omega$. To justify identifying this flux with \eqref{eq:one}, translate the entire bra and ket into their respective energy tubes. Energy damping makes the compact charge form equal to its operator value on $\core$ by \cite[Eqs.~(5.16), (5.21)--(5.22)]{OAI}. We may first remove the damping of the single-field ket, since its test is smooth, and apply \eqref{eq:one} to the still-damped bra. The boundary values of the single-current insertion and the vacuum flux estimate then remove the remaining damping \cite[Proposition~5.3 and the estimate following Lemma~5.4]{OAI}.
+First consider a single homogeneous field with $v=A(f)\Omega$ and $\beta=\Im\Delta_A$. Equation~\eqref{eq:one} holds for all real translates of $v$. Since $Q_0^*$ is closed,
+\[
+ \overline{\spn}\{U(y)v:y\in\mathbb R^4\}\subseteq\ker(Q_0^*+\beta).
+\]
+The subspace on the left reduces translations, so it contains $v_\delta=e^{-\delta P^0}v$ for every $\delta>0$. For a compact polynomial bra $w=C\Omega$ write $w_\epsilon=e^{-\epsilon P^0}w$. Both damped vectors belong to $\core$. Lemma~\ref{lem:odd} now gives the exact identity
+\[
+ q_J(w_\epsilon,v_\delta)
+ =\langle Q_0w_\epsilon,v_\delta\rangle
+ =-\beta\langle w_\epsilon,v_\delta\rangle,\qquad \epsilon,\delta>0 .
+\]
+It holds also after independent real translations of the two tests. By the odd difference \eqref{eq:oddflux} and the original Ward actions, the compact flux has the two translation spectra of Section~\ref{tr:sec}. Its continuation is the form on the left. Taking the distributional boundary in the two translations therefore gives the single-field commutator identity with undamped bra and ket. For compact smooth smearings both boundary expressions are smooth in the translations, so this holds at the original placements. Only the adjoint relation on the undamped ket has been used.
 
 For a field in the middle of the product, the other fields to its right initially prevent this use of the vacuum. Translate those fields to an open set of configurations spacelike to both $A_j(f_j)$ and its compact current integral. Locality then moves the field, or its integrated variation, to the rightmost position. The two commutations give the same statistics sign because $J$ is even. The identity for the rightmost field proves equality on this open set. With the earlier entries held smeared, the difference of the two matrix elements is a boundary value in the ordered translation tube of the later fields \cite[Proposition~5.3]{OAI}. Uniqueness extends the equality to their original positions.
 
-Summing the variations over $j$ gives \eqref{eq:word} against compact polynomial bras. Continue those bras to their damped translates, then take the real translates, dilatations and smooth dilatation averages used to generate $\core$. This proves the identity on the stated domain. The vacuum has charge zero, corresponding to the empty product. Continuity of the joint field distributions extends the result from products of tests to arbitrary compact joint tests.
+Summing the variations gives $q_J(w,\Psi)=q\langle w,\Psi\rangle$ as a compact flux for all real translates of the two polynomials. Continue both sides into their energy tubes. For $\phi=e^{-\eta\cdot P}w$ with $\eta\in V_+$, Lemma~\ref{lem:odd} gives
+\[
+ \langle Q_0\phi,e^{-\delta P^0}\Psi\rangle
+   =q\langle\phi,e^{-\delta P^0}\Psi\rangle .
+\]
+With $\phi$ fixed, norm convergence as $\delta\downarrow0$ proves \eqref{eq:word}. Real translations and dilatations preserve the class of damped polynomial bras. The compact dilatation averages defining $\core$ are allowed in the graph norms in \eqref{eq:oddflux} by Section~\ref{tr:core} and smoothness under $D$ and $B$. This proves \eqref{eq:word} on all of $\core$. The empty product has charge zero. Continuity of the joint field distributions extends the result to compact joint tests.
 
 We use the following core criterion for $D'$ and, in Appendix~\ref{sec:energy}, for powers of the energy.
 \begin{lemma}[A core invariant under a unitary group]\label{lem:groupcore}
@@ -2367,7 +2422,13 @@ For the Ward calculation these products must stay in the charge-zero space. We f
 
 The group $e^{isQ}$ fixes the vacuum and preserves each cut algebra in $\N$, so it commutes with the cut modular groups. Equation~\eqref{nf:mod} gives commutation with $e^{itH_g}$. Monotone convergence of the quadratic moment forms gives commutation with $e^{itK_n}$, and translation invariance of $Q$ gives it for every translated origin as well. Moreover, $T$ and $V$ are neutral. Their bounded polar cutoffs commute with $e^{isQ}$, as do their translates, their transforms under the interval modular group, and the linear combinations used to approximate $\ell_2$. Products of these approximants with energy damping therefore take $\Omega$ into $\ker Q$. The finite interpolation in \cite[Proposition~7.3]{OAI} uses only the null unitaries just considered. Its Hilbert limits remain neutral, and so do its distributional boundary values, as may be seen by testing against a vector orthogonal to $\ker Q$. Applying \cite[Lemma~7.4]{OAI} to Proposition~\ref{pol:one} identifies the interpolated products with our earlier single insertion wherever both have been defined.
 
-Write $\ell_{\rm rem}=\ell-\ell_2$. To test this remainder, place its dimension-two insertion at Euclidean infinity in a vacuum correlation function $W$, taking $\lim_{r\to\infty}r^4 W(\ell_{\rm rem}(ru)\,\cdots)$ along a unit vector $u$~\cite[Eq.~(7.17)]{OAI}. The low-energy estimate of \cite[Corollary~6.5]{OAI} gives an extra power of the energy in the overlap of this remainder with interval-localized states. Even after multiplication by $r^4$, their damped overlap at imaginary time $r$ then decays as $O(r^{-1})$. Propagating this decay to the short products is the content of \cite[Proposition~7.6]{OAI}. Both the approximants and the interval real spaces in that calculation belong to $\N$. The remaining current term in \cite[Proposition~7.8]{OAI} is $QV(f)\Omega$, which vanishes by \eqref{eq:one} and Lemma~\ref{lem:core}. The two-field Ward identity~\cite[Theorem~7.11, Eq.~(7.52)]{OAI} now gives
+Write $\ell_{\rm rem}=\ell-\ell_2$. To test this remainder, place its dimension-two insertion at Euclidean infinity in a vacuum correlation function $W$, taking $\lim_{r\to\infty}r^4 W(\ell_{\rm rem}(ru)\,\cdots)$ along a unit vector $u$~\cite[Eq.~(7.17)]{OAI}. The low-energy estimate of \cite[Corollary~6.5]{OAI} gives an extra power of the energy in the overlap of this remainder with interval-localized states. Even after multiplication by $r^4$, their damped overlap at imaginary time $r$ then decays as $O(r^{-1})$. Propagating this decay to the short products is the content of \cite[Proposition~7.6]{OAI}. Both the approximants and the interval real spaces in that calculation belong to $\N$.
+
+Here we spell out where the charge enters the short-product argument. Write $F_J(A)$ for the flux of $J$ around a single target $A$ in the analytic pair construction of \cite[Proposition~7.8]{OAI}. For the original target $V$, the comparison with the compact commutator gives a multiple of $QV(f)\Omega$ after smearing. This vanishes by \eqref{eq:one} and Lemma~\ref{lem:core}, even against a charged polynomial bra. The translation flux of $t$ acts on this target with the original translation normalization by \eqref{eq:killcurl}.
+
+To pass to the scalar target one cannot yet apply an operator $L$ to a general state. Differentiate the target $V$ at fixed enclosing surface and use $\partial\cdot V=\Box L$ in the analytic pairs. The $J$ flux on $L$ and the difference between the translation flux on $L$ and its prescribed derivative both solve the homogeneous wave equation~\cite[Eq.~(7.24)]{OAI}. They are neutral translation waves, respectively a scalar of dimension two and a vector of dimension three. After a fixed timelike damping their spectral measures are locally finite. The wave equation restricts them to the null cone. At nonzero null momentum a wave of dimension $d$ requires boost weight $d-1$ in its amplitude, as in Section~\ref{nf:face}. This exceeds the maximal weights zero and one here. Positive dimension excludes an atom at zero. Both waves therefore vanish, and subtracting the derivative of the scalar from $V$ gives the same flux laws on $J$. In particular this step uses no vanishing of $Q$ on general original states.
+
+The pair representation transports the translation law to the conformal flux laws for the primary targets. The residual scalar argument of \cite[Secs.~7.5--7.6, Theorem~7.11]{OAI} then applies within the neutral products just described. The dilatation flux around $L$ in \cite[Eq.~(7.52)]{OAI} gives
 \[
                   2c\,W((\ell_{\rm rem})_\infty L)=0 .
 \]
@@ -2703,7 +2764,15 @@ separation gives $Z_A+Z_C=iH_g Z$. Equation \eqref{nf:energy} and boundedness
 of the translation commutator of a smoothed operator imply
 $Z_A,Z_C\in\operatorname{Dom}(1+a)^{1/2}$, by interpolation. The vector $Z$ lies in the domain of every finite power of the energy.
 
-To integrate the boost current, take a transverse and normal cutoff $\chi_R=\chi(u/R,y/R)$ with $\chi$ smooth, compactly supported and equal to one near zero. A smooth step $\rho$ selects a spacelike slab separating the two operators. We use $\rho=\vartheta((u+v)/(\epsilon_0 w(u,y)))$, where $\vartheta$ is a smooth step and $w$ is positive, smooth and homogeneous of degree one outside a compact set. Take $\epsilon_0>0$ sufficiently small that the transition near $u=0$ misses the causal domains of both operator supports on the plane. Let
+To integrate the boost current, take a transverse and normal cutoff $\chi_R=\chi(u/R,y/R)$ with $\chi$ smooth, compactly supported and equal to one near zero. A smooth step $\rho$ selects a spacelike slab separating the two operators. We use $\rho=\vartheta((u+v)/(\epsilon_0 w(u,y)))$, where $\vartheta$ is a smooth step and $w$ is positive, smooth and homogeneous of degree one outside a compact set. Choose $w$ comparable to $\sqrt{1+u^2+|y|^2}$ with bounded first derivatives and take $\epsilon_0>0$ small enough that the transition near $u=0$ misses the causal domains of both compact tests. For the varying operators one needs separation along the entire opposite half of the slab. Reduce $c$ so the fixed right and reflected left truncations have profiles $\alpha|y|^2+c$ and its reflection. Put $R_0=1/(2\alpha)$. For $u=-d\le0$, a point $(u',v',y')$ of the left truncation obeys $0<u'<R_0$ and $v'<-c-|y'|^2/[2(R_0-u')]$. Minimizing
+\[
+ \frac{|y'|^2}{2(R_0-u')}+\frac{|y-y'|^2}{2(u'+d)}
+\]
+over $y'$ gives $|y|^2/[2(R_0+d)]$. Thus $v>-c-|y|^2/[2(R_0+d)]$ ensures spacelike separation from the entire left truncation. The distance in $v$ from $v=d$ to this threshold is
+\[
+ d+c+\frac{|y|^2}{2(R_0+d)}\ge c_1\sqrt{1+d^2+|y|^2}
+\]
+for some $c_1>0$, by $d+c\ge\min(1,c/R_0)(d+R_0)$ and the arithmetic--geometric mean bound. This ensures separation for the negative half of the slab uniformly in small $s$. Reflection treats its positive half, as in \cite[Eq.~(3.5)]{OAI}. Let
 $\mathfrak b^{(j)}_\alpha=vA_{j,\alpha v}-u A_{j,\alpha u}$ be the conserved boost
 current, let $\mathfrak b^{(j)}_f=\int \mathfrak b^{(j)}_\alpha f^\alpha\,d^4x$, and set
 $f_R=\chi_R\,d\rho$. Let $\theta_-(u)$ be a smooth cutoff equal to one for
@@ -2771,11 +2840,10 @@ The series converges by the two energy derivatives at its upper end and
 geometrically at its lower end. A scaled Jordan flux is a finite sum of these
 terms times powers of $\log R$.
 
-We can now pass from the polynomial $C_0$ to an operator in the opposite wedge. For $C_0$ the boost Ward identity gives $\mathbf1_{j=0}\langle BC_0\Omega,A\Omega\rangle$. By self-adjointness we can put $B$ on the fixed vector $A\Omega$. Conservation and the large-radius decay just proved identify this matrix element with the flux integrated against a fixed partition of the slab at $A$. If $\eta_A$
+We can now pass from the polynomial $C_0$ to an operator in the opposite wedge. For $C_0$ the boost Ward identity gives $\mathbf1_{j=0}\langle BC_0\Omega,A\Omega\rangle$. By self-adjointness we can put $B$ on the fixed vector $A\Omega$. The causal shadow of $\supp A$ on the time-zero slice is a compact subset of $W$. Fix a partition near this intersection in a thin slab inside $W$, spacelike to every such $C_0$. For each $C_0$ one may narrow the slab near its own time-zero intersection in $W'$ while keeping the partition at $A$ and the slab at infinity fixed. Conservation and the large-radius decay just proved transfer the compact Ward action around $C_0$ to this fixed partition at $A$. If $\eta_A$
 is the vector obtained by applying this local flux to the vacuum, the resulting functional in $C_0\Omega$ is bounded by
 $2\|\eta_A\|\|A\|\|C_0\Omega\|$ because $C_0 A\Omega=\epsilon A C_0\Omega$.
-It extends to the Hermitian real space of the opposite wedge by wedge
-Tomita density. The two localized Ward relations for $C_s$ and $A_s$ thus
+Lemma~\ref{lem:wedge} extends this bounded real functional to $C_s\Omega$ in the opposite wedge. Only now replace the fixed partition by the negative half-slab. The separation estimate above makes it spacelike to $C_s$, and the commutator with $A$ vanishes off its compact causal intersection with the slab. The cutoffs leave this intersection unchanged for large $R$ and small $\delta$. Interchanging the fixed and varying sides gives the other identity. The two localized Ward relations for $C_s$ and $A_s$ thus
 have right sides $\mathcal C_\epsilon(\mathfrak b^{(j)}_{\theta_-f_R}\Omega,C_sA\Omega)$
 and $-\mathcal C_\epsilon(\mathfrak b^{(j)}_{\theta_+f_R}\Omega,CA_s\Omega)$;
 their left sides are respectively
